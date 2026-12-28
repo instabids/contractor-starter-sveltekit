@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Contractor & Home-Project Starter (SvelteKit)",
+  "description": "MIT SvelteKit 2 + Svelte 5 + TypeScript starter with keyless zero-cookie home-project calculators (credit=off default) and 47 bilingual Open Home Quote Standard (OHQS v1) scope forms. Maintained by InstaBids Labs, Inc.",
+  "folders": ["src"],
+  "excludeFolders": ["node_modules", ".svelte-kit", "build"],
+  "rules": [
+    "Keep credit='off' by default on CalculatorEmbed and use rel='nofollow noopener noreferrer' on optional attribution or external instabids.ai links.",
+    "Resolve OHQS v1 conditional questions locally in memory using @ohqs/schema and prune hidden answers before JSON export.",
+    "Never invent prices, labor rates, or cost estimates in calculators or scope forms."
+  ]
+}
